@@ -1,0 +1,13 @@
+__pycache__/
+.venv
+.env
+.pytest_cache/
+.uv-cache/
+.python-version
+AGENTS.md
+uv_command.txt
+TESTING_CICD_SCRATCHPAD.md
+load_tests/results/
+tests/README.md
+load_tests/README.md
+dustbin/
